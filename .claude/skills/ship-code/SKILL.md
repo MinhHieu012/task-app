@@ -1,6 +1,6 @@
 ---
-name: ship
-description: Commit, push and open a GitHub PR for the current task-app changes, after lint/typecheck/test pass. Use only when the user asks to ship — e.g. "commit và push", "tạo pr", "push lên", "commit push tạo pr", "ship", "/ship".
+name: ship-code
+description: Commit, push and open a GitHub PR for the current task-app changes, after lint/typecheck/test pass. Use only when the user asks to ship — e.g. "commit và push", "tạo pr", "push lên", "commit push tạo pr", "ship", "/ship-code".
 argument-hint: "[short description of the change]"
 ---
 
